@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5569d510bda638f38fadd829ea020abd {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position: fixed; bottom: 20px; left: 20px; z-index: 9999; background: white; padding: 8px 12px; border: 1px solid #999; border-radius: 6px; font-size: 13px; max-width: 270px;"><b>Linha 6099-10</b><br>TERM. GRAJAÚ → DIVISA DE EMBU-GUAÇU<br>Embarque: HILÁRIO B/C<br>Desembarque: ANA CAROLINA B/C<br>Próximo ônibus: prefixo 66294 — em 78 min (às 18:18) ♿<br>Caminhada: 178 m</div>
+    
+            <div class="folium-map" id="map_5569d510bda638f38fadd829ea020abd" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5569d510bda638f38fadd829ea020abd = L.map(
+                "map_5569d510bda638f38fadd829ea020abd",
+                {
+                    center: [-23.774388000000002, -46.720929999999996],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c12560e2bf981cadfa78142a74eae1a3 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u00a9 Esri \u2014 Source: Esri, HERE, Garmin, OpenStreetMap contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c12560e2bf981cadfa78142a74eae1a3.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            var feature_group_629217922b393543c60547cd866dc692 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_b0bfd3f3ff908c2675ca701fdc830c39 = L.marker(
+                [-23.744071, -46.70707],
+                {
+}
+            ).addTo(feature_group_629217922b393543c60547cd866dc692);
+        
+    
+            var icon_19a7a7511bc78380aba54d0de7851634 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f946d8d0e49d4157fd24cd887f814582 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94c03269234d86540f07fb0b717fee41 = $(`<div id="html_94c03269234d86540f07fb0b717fee41" style="width: 100.0%; height: 100.0%;"><b>Origem</b><br>-23.744071, -46.707070</div>`)[0];
+                popup_f946d8d0e49d4157fd24cd887f814582.setContent(html_94c03269234d86540f07fb0b717fee41);
+            
+        
+
+        marker_b0bfd3f3ff908c2675ca701fdc830c39.bindPopup(popup_f946d8d0e49d4157fd24cd887f814582)
+        ;
+
+        
+    
+    
+            marker_b0bfd3f3ff908c2675ca701fdc830c39.bindTooltip(
+                `<div>
+                     Origem
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b0bfd3f3ff908c2675ca701fdc830c39.setIcon(icon_19a7a7511bc78380aba54d0de7851634);
+            
+    
+            var marker_368acb5db22631b7d961ccf03debfd1a = L.marker(
+                [-23.804705, -46.73479],
+                {
+}
+            ).addTo(feature_group_629217922b393543c60547cd866dc692);
+        
+    
+            var icon_b44f51310032fd36be000edf63177bd7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_021889f6005ef7bc3a12dccc9e8ff531 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6241f4aa1ca8d08884b0daeb9c87540e = $(`<div id="html_6241f4aa1ca8d08884b0daeb9c87540e" style="width: 100.0%; height: 100.0%;"><b>Destino</b><br>-23.804705, -46.734790</div>`)[0];
+                popup_021889f6005ef7bc3a12dccc9e8ff531.setContent(html_6241f4aa1ca8d08884b0daeb9c87540e);
+            
+        
+
+        marker_368acb5db22631b7d961ccf03debfd1a.bindPopup(popup_021889f6005ef7bc3a12dccc9e8ff531)
+        ;
+
+        
+    
+    
+            marker_368acb5db22631b7d961ccf03debfd1a.bindTooltip(
+                `<div>
+                     Destino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_368acb5db22631b7d961ccf03debfd1a.setIcon(icon_b44f51310032fd36be000edf63177bd7);
+            
+    
+            var marker_29c24d74e40f970f58555b697e36a844 = L.marker(
+                [-23.744767, -46.707007],
+                {
+}
+            ).addTo(feature_group_629217922b393543c60547cd866dc692);
+        
+    
+            var icon_3aea728f021fbeb748abff166f0672d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "arrow-up",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_04a6397e03dbf4cf9e15f6e4362804f2 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_1d6902ee6c847ee1238ba5e9459dd943 = $(`<div id="html_1d6902ee6c847ee1238ba5e9459dd943" style="width: 100.0%; height: 100.0%;"><b>Embarque</b><br>HILÁRIO B/C<br>Parada 230009864<br>🚍 66294: em 78 min (às 18:18)</div>`)[0];
+                popup_04a6397e03dbf4cf9e15f6e4362804f2.setContent(html_1d6902ee6c847ee1238ba5e9459dd943);
+            
+        
+
+        marker_29c24d74e40f970f58555b697e36a844.bindPopup(popup_04a6397e03dbf4cf9e15f6e4362804f2)
+        ;
+
+        
+    
+    
+            marker_29c24d74e40f970f58555b697e36a844.bindTooltip(
+                `<div>
+                     Embarque
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_29c24d74e40f970f58555b697e36a844.setIcon(icon_3aea728f021fbeb748abff166f0672d1);
+            
+    
+            var marker_63c3a693b595e16ee418b32474f9260c = L.marker(
+                [-23.803805, -46.73479],
+                {
+}
+            ).addTo(feature_group_629217922b393543c60547cd866dc692);
+        
+    
+            var icon_1cd750b2bdf9e87b54de676ed44a7eb8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "arrow-down",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_28a9336ec028236c8c7adca86db1e5b4 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0f1129f4a695e814c7be87d9da88d93a = $(`<div id="html_0f1129f4a695e814c7be87d9da88d93a" style="width: 100.0%; height: 100.0%;"><b>Desembarque</b><br>ANA CAROLINA B/C<br>Parada 560009175<br>🚍 66294: em 19 min (às 17:19)</div>`)[0];
+                popup_28a9336ec028236c8c7adca86db1e5b4.setContent(html_0f1129f4a695e814c7be87d9da88d93a);
+            
+        
+
+        marker_63c3a693b595e16ee418b32474f9260c.bindPopup(popup_28a9336ec028236c8c7adca86db1e5b4)
+        ;
+
+        
+    
+    
+            marker_63c3a693b595e16ee418b32474f9260c.bindTooltip(
+                `<div>
+                     Desembarque
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_63c3a693b595e16ee418b32474f9260c.setIcon(icon_1cd750b2bdf9e87b54de676ed44a7eb8);
+            
+    
+            feature_group_629217922b393543c60547cd866dc692.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            var feature_group_b23a68111a8a9d4f3fd516f5a69e8e20 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_5b2192f966c507535de7e90250e9abce = L.circleMarker(
+                [-23.777013, -46.722914],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_05bb5de14128fd879c4d78d1f04bf2f0 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_aa1269101d37d1928f10e99fcfebdba8 = $(`<div id="html_aa1269101d37d1928f10e99fcfebdba8" style="width: 100.0%; height: 100.0%;"><b>Parada 1 do trecho</b><br>JOSÉ NICOLAU DE LIMA B/C<br>Parada 560009159<br>🚍 66294: em 37 min (às 17:37)</div>`)[0];
+                popup_05bb5de14128fd879c4d78d1f04bf2f0.setContent(html_aa1269101d37d1928f10e99fcfebdba8);
+            
+        
+
+        circle_marker_5b2192f966c507535de7e90250e9abce.bindPopup(popup_05bb5de14128fd879c4d78d1f04bf2f0)
+        ;
+
+        
+    
+    
+            circle_marker_5b2192f966c507535de7e90250e9abce.bindTooltip(
+                `<div>
+                     1. JOSÉ NICOLAU DE LIMA B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_690cfb43b1cb3c388811d6378dbf2287 = L.circleMarker(
+                [-23.78024, -46.724711],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_a876846ac1c8c896e2e2275a4545722f = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_669ab064ea0e8f3611c401cd79b7d455 = $(`<div id="html_669ab064ea0e8f3611c401cd79b7d455" style="width: 100.0%; height: 100.0%;"><b>Parada 2 do trecho</b><br>ELEVATÓRIA SABESP B/C<br>Parada 560009162<br>🚍 66294: em 32 min (às 17:32)</div>`)[0];
+                popup_a876846ac1c8c896e2e2275a4545722f.setContent(html_669ab064ea0e8f3611c401cd79b7d455);
+            
+        
+
+        circle_marker_690cfb43b1cb3c388811d6378dbf2287.bindPopup(popup_a876846ac1c8c896e2e2275a4545722f)
+        ;
+
+        
+    
+    
+            circle_marker_690cfb43b1cb3c388811d6378dbf2287.bindTooltip(
+                `<div>
+                     2. ELEVATÓRIA SABESP B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_229805732d64a6eecaab0d06baa40e3b = L.circleMarker(
+                [-23.786102, -46.726012],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_951c3fbf263deb642885668d33ead761 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_d0497bd632abd03e33c4e00bea86cb86 = $(`<div id="html_d0497bd632abd03e33c4e00bea86cb86" style="width: 100.0%; height: 100.0%;"><b>Parada 3 do trecho</b><br>NIELS C. SORENSEN B/C<br>Parada 560009165<br>🚍 66294: em 28 min (às 17:28)</div>`)[0];
+                popup_951c3fbf263deb642885668d33ead761.setContent(html_d0497bd632abd03e33c4e00bea86cb86);
+            
+        
+
+        circle_marker_229805732d64a6eecaab0d06baa40e3b.bindPopup(popup_951c3fbf263deb642885668d33ead761)
+        ;
+
+        
+    
+    
+            circle_marker_229805732d64a6eecaab0d06baa40e3b.bindTooltip(
+                `<div>
+                     3. NIELS C. SORENSEN B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_309f5a1e4ea03af5b48f7b3561c58926 = L.circleMarker(
+                [-23.790935, -46.726858],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_81e69a2c90f498d54d9d40c4a7411513 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0869c6ef03e431f79159e4f4fcef7a3c = $(`<div id="html_0869c6ef03e431f79159e4f4fcef7a3c" style="width: 100.0%; height: 100.0%;"><b>Parada 4 do trecho</b><br>ALFREDO REIMBERG B/C<br>Parada 560009166<br>🚍 66294: em 27 min (às 17:27)</div>`)[0];
+                popup_81e69a2c90f498d54d9d40c4a7411513.setContent(html_0869c6ef03e431f79159e4f4fcef7a3c);
+            
+        
+
+        circle_marker_309f5a1e4ea03af5b48f7b3561c58926.bindPopup(popup_81e69a2c90f498d54d9d40c4a7411513)
+        ;
+
+        
+    
+    
+            circle_marker_309f5a1e4ea03af5b48f7b3561c58926.bindTooltip(
+                `<div>
+                     4. ALFREDO REIMBERG B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a554d27a301b557c311936e00a238b6 = L.circleMarker(
+                [-23.793253, -46.729063],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_e4d9fbd69cf255ddc4f730397097bc91 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_66665c7acb333d02a75d4bbd76e16683 = $(`<div id="html_66665c7acb333d02a75d4bbd76e16683" style="width: 100.0%; height: 100.0%;"><b>Parada 5 do trecho</b><br>ESTRADA DO PINHAL B/C<br>Parada 560009170<br>🚍 66294: em 25 min (às 17:25)</div>`)[0];
+                popup_e4d9fbd69cf255ddc4f730397097bc91.setContent(html_66665c7acb333d02a75d4bbd76e16683);
+            
+        
+
+        circle_marker_0a554d27a301b557c311936e00a238b6.bindPopup(popup_e4d9fbd69cf255ddc4f730397097bc91)
+        ;
+
+        
+    
+    
+            circle_marker_0a554d27a301b557c311936e00a238b6.bindTooltip(
+                `<div>
+                     5. ESTRADA DO PINHAL B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6f4d907e93d17828fba072c2ed0fbc70 = L.circleMarker(
+                [-23.798989, -46.731158],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_c16fd0b9d4f6d8abe8a0e600f0ea0b4b = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_3cb20dab8a2956aff2c5bea29d79e893 = $(`<div id="html_3cb20dab8a2956aff2c5bea29d79e893" style="width: 100.0%; height: 100.0%;"><b>Parada 6 do trecho</b><br>BALTAZARINI B/C<br>Parada 560009171<br>🚍 66294: em 22 min (às 17:22)</div>`)[0];
+                popup_c16fd0b9d4f6d8abe8a0e600f0ea0b4b.setContent(html_3cb20dab8a2956aff2c5bea29d79e893);
+            
+        
+
+        circle_marker_6f4d907e93d17828fba072c2ed0fbc70.bindPopup(popup_c16fd0b9d4f6d8abe8a0e600f0ea0b4b)
+        ;
+
+        
+    
+    
+            circle_marker_6f4d907e93d17828fba072c2ed0fbc70.bindTooltip(
+                `<div>
+                     6. BALTAZARINI B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_be47babbccb06099aa406e118d85faf7 = L.circleMarker(
+                [-23.80117, -46.733875],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f4e9c", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_b23a68111a8a9d4f3fd516f5a69e8e20);
+        
+    
+        var popup_082c8c021501890e9bec9dab24040128 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_45b97a2c0278e767e33832a45ffae275 = $(`<div id="html_45b97a2c0278e767e33832a45ffae275" style="width: 100.0%; height: 100.0%;"><b>Parada 7 do trecho</b><br>ESTRADA DO PAIOL B/C<br>Parada 560009173<br>🚍 66294: em 20 min (às 17:20)</div>`)[0];
+                popup_082c8c021501890e9bec9dab24040128.setContent(html_45b97a2c0278e767e33832a45ffae275);
+            
+        
+
+        circle_marker_be47babbccb06099aa406e118d85faf7.bindPopup(popup_082c8c021501890e9bec9dab24040128)
+        ;
+
+        
+    
+    
+            circle_marker_be47babbccb06099aa406e118d85faf7.bindTooltip(
+                `<div>
+                     7. ESTRADA DO PAIOL B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_b23a68111a8a9d4f3fd516f5a69e8e20.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            var feature_group_78603c04372b39967fb9a0443bec783a = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_35de5f2e0a39e603030892a3b1a0ae11 = L.circleMarker(
+                [-23.822356, -46.735702],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_35de5f2e0a39e603030892a3b1a0ae11.bindTooltip(
+                `<div>
+                     JUZA B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c0f1bab6d0c8e736151a8e9bf973f58 = L.circleMarker(
+                [-23.826443, -46.732218],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_5c0f1bab6d0c8e736151a8e9bf973f58.bindTooltip(
+                `<div>
+                     EUZÉBIO COGHI B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_988039238794a159c1068dd5599549ae = L.circleMarker(
+                [-23.824717, -46.734245],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_988039238794a159c1068dd5599549ae.bindTooltip(
+                `<div>
+                     RAVELLO B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e2617569b8c6a38d1338181f1f559a27 = L.circleMarker(
+                [-23.757982, -46.7147],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_e2617569b8c6a38d1338181f1f559a27.bindTooltip(
+                `<div>
+                     CRISTIAN ANDERSEN B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_560ac4196067227ed5e5a997d6ad2abf = L.circleMarker(
+                [-23.750864, -46.710384],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_560ac4196067227ed5e5a997d6ad2abf.bindTooltip(
+                `<div>
+                     DOS MENDES B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fede43862e3a2d0ace718a2219f33c23 = L.circleMarker(
+                [-23.806909, -46.736403],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_fede43862e3a2d0ace718a2219f33c23.bindTooltip(
+                `<div>
+                     JOSÉ LA TORRE B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_660a2024e73c5d9aa64bcc9d5772070c = L.circleMarker(
+                [-23.808968, -46.736957],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_660a2024e73c5d9aa64bcc9d5772070c.bindTooltip(
+                `<div>
+                     ROMÃO BOETA B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ff0fef1d6fd2acffc7a04c93434cf238 = L.circleMarker(
+                [-23.811252, -46.736391],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_ff0fef1d6fd2acffc7a04c93434cf238.bindTooltip(
+                `<div>
+                     LUÍZ BUENO B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0a4d642ab2ae2590281d1e380fc7bb88 = L.circleMarker(
+                [-23.814648, -46.735225],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_0a4d642ab2ae2590281d1e380fc7bb88.bindTooltip(
+                `<div>
+                     AMARO ALVES DO ROSARIO B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_da43f9ee847c9a1d403be4d994ac87a6 = L.circleMarker(
+                [-23.817602, -46.734311],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_da43f9ee847c9a1d403be4d994ac87a6.bindTooltip(
+                `<div>
+                     SERVIDÃO B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e50a69f5cc391ea21e7c2ff9485aaad = L.circleMarker(
+                [-23.773112, -46.720299],
+                {"bubblingMouseEvents": true, "color": "#888", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#888", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(feature_group_78603c04372b39967fb9a0443bec783a);
+        
+    
+            circle_marker_2e50a69f5cc391ea21e7c2ff9485aaad.bindTooltip(
+                `<div>
+                     SATÉLITE ARIEL B/C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var feature_group_bc36c199ddc9555bd1c01dc473452db7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_c3b9e25bd94096c43f692fe1cd518681 = L.marker(
+                [-23.835735, -46.73065499999999],
+                {
+}
+            ).addTo(feature_group_bc36c199ddc9555bd1c01dc473452db7);
+        
+    
+            var icon_64f2d5353fb958f7088dd4dab467d087 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "bus",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d5ed00138063953c6ffa4d44c7ef8a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1bb7abe75e988213f28e666985b29a7a = $(`<div id="html_1bb7abe75e988213f28e666985b29a7a" style="width: 100.0%; height: 100.0%;"><b>Ônibus 66294</b><br>em 78 min (às 18:18)</div>`)[0];
+                popup_3d5ed00138063953c6ffa4d44c7ef8a3.setContent(html_1bb7abe75e988213f28e666985b29a7a);
+            
+        
+
+        marker_c3b9e25bd94096c43f692fe1cd518681.bindPopup(popup_3d5ed00138063953c6ffa4d44c7ef8a3)
+        ;
+
+        
+    
+    
+            marker_c3b9e25bd94096c43f692fe1cd518681.bindTooltip(
+                `<div>
+                     Ônibus 66294
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c3b9e25bd94096c43f692fe1cd518681.setIcon(icon_64f2d5353fb958f7088dd4dab467d087);
+            
+    
+            feature_group_bc36c199ddc9555bd1c01dc473452db7.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            var feature_group_7d4c43f3c76462a48f1a5cd529c5100d = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var poly_line_ab9f6374137a7ab28498f2ef67c52ef3 = L.polyline(
+                [[-23.744767, -46.707007], [-23.777013, -46.722914], [-23.78024, -46.724711], [-23.786102, -46.726012], [-23.790935, -46.726858], [-23.793253, -46.729063], [-23.798989, -46.731158], [-23.80117, -46.733875], [-23.803805, -46.73479]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(feature_group_7d4c43f3c76462a48f1a5cd529c5100d);
+        
+    
+            poly_line_ab9f6374137a7ab28498f2ef67c52ef3.bindTooltip(
+                `<div>
+                     Trajeto do ônibus
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_fbe6fd83721dab8c549494ffe3c0df61 = L.polyline(
+                [[-23.744071, -46.70707], [-23.744767, -46.707007]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "6", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d4c43f3c76462a48f1a5cd529c5100d);
+        
+    
+            poly_line_fbe6fd83721dab8c549494ffe3c0df61.bindTooltip(
+                `<div>
+                     Caminhada até o embarque: 78 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_47c0d8c7f68a2ec034f356f1cf23150a = L.polyline(
+                [[-23.803805, -46.73479], [-23.804705, -46.73479]],
+                {"bubblingMouseEvents": true, "color": "gray", "dashArray": "6", "dashOffset": null, "fill": false, "fillColor": "gray", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7d4c43f3c76462a48f1a5cd529c5100d);
+        
+    
+            poly_line_47c0d8c7f68a2ec034f356f1cf23150a.bindTooltip(
+                `<div>
+                     Caminhada do desembarque ao destino: 100 m
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_7d4c43f3c76462a48f1a5cd529c5100d.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            var layer_control_b5dc3621068d0b95421905c7adcb4f39_layers = {
+                base_layers : {
+                    "https://server.arcgisonline.com/arcgis/rest/services/world_street_map/mapserver/tile/{z}/{y}/{x}" : tile_layer_c12560e2bf981cadfa78142a74eae1a3,
+                },
+                overlays :  {
+                    "Origem, destino, embarque e desembarque" : feature_group_629217922b393543c60547cd866dc692,
+                    "Paradas do trecho" : feature_group_b23a68111a8a9d4f3fd516f5a69e8e20,
+                    "Outras paradas da linha" : feature_group_78603c04372b39967fb9a0443bec783a,
+                    "\u00d4nibus recomendado" : feature_group_bc36c199ddc9555bd1c01dc473452db7,
+                    "Trajeto e caminhadas" : feature_group_7d4c43f3c76462a48f1a5cd529c5100d,
+                },
+            };
+            let layer_control_b5dc3621068d0b95421905c7adcb4f39 = L.control.layers(
+                layer_control_b5dc3621068d0b95421905c7adcb4f39_layers.base_layers,
+                layer_control_b5dc3621068d0b95421905c7adcb4f39_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_5569d510bda638f38fadd829ea020abd);
+
+        
+    
+            map_5569d510bda638f38fadd829ea020abd.fitBounds(
+                [[-23.744071, -46.70707], [-23.804705, -46.73479], [-23.744767, -46.707007], [-23.803805, -46.73479], [-23.744767, -46.707007], [-23.777013, -46.722914], [-23.78024, -46.724711], [-23.786102, -46.726012], [-23.790935, -46.726858], [-23.793253, -46.729063], [-23.798989, -46.731158], [-23.80117, -46.733875], [-23.803805, -46.73479]],
+                {}
+            );
+        
+    
+            tile_layer_c12560e2bf981cadfa78142a74eae1a3.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+                marker_b0bfd3f3ff908c2675ca701fdc830c39.setIcon(icon_19a7a7511bc78380aba54d0de7851634);
+            
+    
+                marker_368acb5db22631b7d961ccf03debfd1a.setIcon(icon_b44f51310032fd36be000edf63177bd7);
+            
+    
+                marker_29c24d74e40f970f58555b697e36a844.setIcon(icon_3aea728f021fbeb748abff166f0672d1);
+            
+    
+                marker_63c3a693b595e16ee418b32474f9260c.setIcon(icon_1cd750b2bdf9e87b54de676ed44a7eb8);
+            
+    
+            feature_group_629217922b393543c60547cd866dc692.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            feature_group_b23a68111a8a9d4f3fd516f5a69e8e20.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+                marker_c3b9e25bd94096c43f692fe1cd518681.setIcon(icon_64f2d5353fb958f7088dd4dab467d087);
+            
+    
+            feature_group_bc36c199ddc9555bd1c01dc473452db7.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+    
+            feature_group_7d4c43f3c76462a48f1a5cd529c5100d.addTo(map_5569d510bda638f38fadd829ea020abd);
+        
+</script>
+</html>
